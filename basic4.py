@@ -28,3 +28,5 @@ if a == b:
 else:
     print("numbers are not equal")
 
+print(a)
+print(b)

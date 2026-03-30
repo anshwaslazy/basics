@@ -3,6 +3,4 @@ print("Hello", a, "WElcome to google")
 print(type(a)) 
 1 
 1.0
-int 
-float 
-str
+print("hello wrold")

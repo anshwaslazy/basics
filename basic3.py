@@ -7,3 +7,4 @@ print(type(result))
 # b = "1"
 # c = int(a) + int(b)
 # print(c)
+print("hello wrold")
